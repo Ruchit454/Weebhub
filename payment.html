@@ -1,0 +1,82 @@
+<!-- payment.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WeebHub Payment</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    @font-face {
+      font-family: 'KungFuMaster';
+      src: url('fonts/KungFuMaster3D-rg5MB.otf') format('opentype');
+    }
+    body {
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(to right, #6a11cb, #2575fc);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    h1 {
+      font-family: 'KungFuMaster', sans-serif;
+      font-size: 4.5rem;
+      letter-spacing: 3px;
+      text-shadow: 0 0 10px #fff, 0 0 20px #ff6ec7, 0 0 30px #ff6ec7;
+      margin-bottom: 10px;
+    }
+    .subtitle {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      font-size: 1.35rem;
+      margin-bottom: 30px;
+    }
+    .payment-box {
+      background: #fff;
+      color: #000;
+      max-width: 500px;
+      width: 100%;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+    input[type="text"], input[type="number"] {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 10px;
+      border: none;
+    }
+    button {
+      padding: 10px 20px;
+      background: #000;
+      color: #fff;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: bold;
+      border: none;
+      margin: 5px;
+    }
+  </style>
+</head>
+<body>
+  <h1>WeebHub</h1>
+  <p class="subtitle">All your Anime watches in one place!</p>
+  <div class="payment-box">
+    <h2>Support WeebHub via UPI</h2>
+    <input type="text" placeholder="Enter UPI ID (e.g. name@bank)">
+    <input type="number" placeholder="Enter amount">
+    <button onclick="confirmPayment()">Pay Now</button>
+    <button onclick="location.href='index.html'">⬅ Back to Home</button>
+  </div>
+
+  <script>
+    function confirmPayment() {
+      alert('✅ Payment feature is under development, stay tuned!');
+    }
+  </script>
+</body>
+</html>

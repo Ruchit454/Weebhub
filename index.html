@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WeebHub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>WeebHub</h1>
+  <p class="tagline">All your Anime watches in one place!</p>
+
+  <div class="content-area">
+    <div class="form-container">
+      <input type="text" id="animeTitle" placeholder="Enter anime title" />
+      <select id="animeStatus">
+        <option value="watching">Watching</option>
+        <option value="completed">Completed</option>
+        <option value="watchlist">Watchlist</option>
+        <option value="dropped">Dropped</option>
+      </select>
+      <button onclick="addAnime()">Add Anime</button>
+    </div>
+
+    <div class="tabs">
+      <button class="tab-button active" onclick="showTab('watching')">Watching</button>
+      <button class="tab-button" onclick="showTab('completed')">Completed</button>
+      <button class="tab-button" onclick="showTab('watchlist')">Watchlist</button>
+      <button class="tab-button" onclick="showTab('dropped')">Dropped</button>
+    </div>
+
+    <div class="tab-content" id="watching"></div>
+    <div class="tab-content" id="completed" style="display: none;"></div>
+    <div class="tab-content" id="watchlist" style="display: none;"></div>
+    <div class="tab-content" id="dropped" style="display: none;"></div>
+  </div>
+
+  <div class="floating-buttons">
+    <a href="chat.html" class="chat-btn">💬 Chat</a>
+    <a href="payment.html" class="pay-btn">💳 Pay</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

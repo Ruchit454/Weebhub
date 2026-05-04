@@ -1,0 +1,162 @@
+/* Load custom font */
+@font-face {
+    font-family: 'KungFuMaster';
+    src: url('fonts/KungFuMaster3D-rg5MB.otf') format('opentype');
+  }
+  
+  body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  h1 {
+    font-family: 'KungFuMaster', sans-serif;
+    font-size: 4.5rem;
+    letter-spacing: 3px;
+    text-shadow: 0 0 10px #fff, 0 0 20px #ff6ec7, 0 0 30px #ff6ec7;
+    animation: slideIn 1s ease-out;
+    margin-bottom: 10px;
+  }
+  
+  .subtitle {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    font-size: 1.35rem;
+    margin-bottom: 30px;
+  }
+  
+  @keyframes slideIn {
+    from {
+      opacity: 0;
+      transform: translateY(-30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .content-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    max-width: 800px;
+    width: 100%;
+  }
+  
+  .form-container {
+    margin-bottom: 20px;
+  }
+  
+  input, select, button {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 10px;
+    border: none;
+    font-size: 1rem;
+    font-family: 'Arial', sans-serif;
+  }
+  
+  button {
+    cursor: pointer;
+    background-color: #ffffff;
+    color: #000;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+  }
+  
+  button:active {
+    background-color: #000;
+    color: #fff;
+    transform: scale(0.97);
+  }
+  
+  .tabs {
+    margin-bottom: 20px;
+  }
+  
+  .tab-button {
+    background: #fff;
+    color: #000;
+    padding: 10px 20px;
+    border-radius: 20px;
+    margin: 5px;
+    cursor: pointer;
+    font-family: 'Arial', sans-serif;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+  }
+  
+  .tab-button:hover {
+    background-color: #ddd;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  .tab-button.active {
+    background: #000;
+    color: #fff;
+    border: 2px solid #fff;
+    transform: scale(1.05);
+  }
+  
+  .tab-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+  
+  .card {
+    background-color: #fff;
+    color: #000;
+    width: 150px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: scale(1.05);
+  }
+  
+  .card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  .card p {
+    padding: 10px;
+    font-weight: bold;
+    font-family: 'Arial', sans-serif;
+  }
+  
+  .floating-buttons {
+    position: fixed;
+    bottom: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+  }
+  
+  .chat-btn, .pay-btn {
+    padding: 10px 20px;
+    background: #000;
+    color: #fff;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
